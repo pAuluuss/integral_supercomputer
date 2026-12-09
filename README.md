@@ -46,8 +46,8 @@ $$
 $$
 I \approx \frac{h}{3}\left[
 f(a)+f(b)
-+4\sum_{\substack{i=1\\i\text{ нечётное}}}^{n-1}f(a+ih)
-+2\sum_{\substack{i=2\\i\text{ чётное}}}^{n-2}f(a+ih)
++4\sum_{\substack{i=1\i\text{ нечётное}}}^{n-1}f(a+ih)
++2\sum_{\substack{i=2\i\text{ чётное}}}^{n-2}f(a+ih)
 \right]
 $$
 
