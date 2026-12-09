@@ -43,13 +43,15 @@ $$
 
 **Метод Симпсона**
 
+
 $$
 I \approx \frac{h}{3}\left[
 f(a)+f(b)
-+4\sum_{\substack{i=1\\i\text{ ,нечётное}}}^{n-1}f(a+ih)
-+2\sum_{\substack{i=2\\i\text{ ,чётное}}}^{n-2}f(a+ih)
++4\sum_{k=1}^{n/2}f\left(a+(2k-1)h\right)
++2\sum_{k=1}^{n/2-1}f\left(a+2kh\right)
 \right]
 $$
+
 
 Здесь $h=(b-a)/n$ — шаг интегрирования. Для метода Симпсона $n$ должно быть чётным.
 
