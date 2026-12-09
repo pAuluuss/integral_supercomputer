@@ -28,29 +28,32 @@ integral_supercomputer/
 **Метод средних прямоугольников**
 
 $$
-I \approx h \sum_{i=0}^{n-1}
-f\left(a+\left(i+\frac{1}{2}\right)h\right)
+\int_a^b f(x)\,dx \approx h \sum_{i=1}^{n} f(x_{i-0.5h})
 $$
+
 
 **Метод трапеций**
 
+
 $$
-I \approx h\left(
-\frac{f(a)+f(b)}{2}
-+\sum_{i=1}^{n-1}f(a+ih)
-\right)
+\int_a^b f(x)\,dx \approx h \sum_{i=1}^{n}
+\frac{f(x_i)-f(x_{i-1})}{2}
 $$
+
 
 **Метод Симпсона**
 
 
+
 $$
-I \approx \frac{h}{3}\left[
-f(a)+f(b)
-+4\sum_{k=1}^{n/2}f\left(a+(2k-1)h\right)
-+2\sum_{k=1}^{n/2-1}f\left(a+2kh\right)
+\int_a^b f(x)\,dx \approx
+\frac{h}{3}\left[
+f_0+f_{2n}
++2\sum_{i=2,4,\ldots}^{2n-2}f_i
++4\sum_{i=1,3,\ldots}^{2n-1}f_i
 \right]
 $$
+
 
 
 Здесь $h=(b-a)/n$ — шаг интегрирования. Для метода Симпсона $n$ должно быть чётным.
